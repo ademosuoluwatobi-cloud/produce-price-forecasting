@@ -1,0 +1,11 @@
+🛠️ Installation and Execution
+To explore the notebook or run the models locally on your machine, simply clone the repository and install the necessary dependencies:
+
+git clone [https://github.com/ademosuoluwatobi-cloud/produce-price-forecasting.git](https://github.com/ademosuoluwatobi-cloud/produce-price-forecasting.git)
+cd produce-price-forecasting
+pip install -r requirements.txt
+
+👤 Author
+Oluwatobi Ademosu 3MTT Data Science Fellow
+
+Cohort: 3MTT Data Science (2026) NextGen Cohort

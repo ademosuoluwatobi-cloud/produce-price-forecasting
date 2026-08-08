@@ -1,0 +1,15 @@
+# Streamlit theme for the Produce Price Forecasting app.
+# Deep market green on warm paper: readable, and it stays out of the way of the charts.
+
+[theme]
+primaryColor = "#1F6F5C"
+backgroundColor = "#F7F6F2"
+secondaryBackgroundColor = "#EDEBE4"
+textColor = "#1A1A17"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

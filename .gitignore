@@ -1,0 +1,32 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+**/.ipynb_checkpoints/
+
+# Notebooks are committed WITH their outputs on purpose. A reviewer may read the
+# repository on GitHub without running anything, and stripped outputs make the
+# work invisible to them.
+
+# models/app_bundle.joblib IS committed (about 36 KB). Streamlit Cloud does not
+# run the export script, so the app needs the artefact present in the repository.
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editors ---
+.vscode/
+.idea/
+*.swp
+
+# --- Scratch ---
+scratch/
+*.log

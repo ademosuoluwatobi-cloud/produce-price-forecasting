@@ -1,0 +1,49 @@
+{
+  "model_name": "produce_price_forecaster",
+  "version": "2.0",
+  "author": "Oluwatobi Ademosu - 3MTT Data Science NextGen Cohort 1",
+  "intended_use": "Short-horizon retail price forecasting for perishable produce across Nigerian market centres, supporting trader planning and early warning.",
+  "out_of_scope": [
+    "Farm-gate or wholesale pricing",
+    "Commodities or markets outside the training set",
+    "Horizons beyond 12 weeks",
+    "Forecasting through policy, currency or conflict shocks"
+  ],
+  "training_data": {
+    "source": "Synthetic benchmark harness built to the WFP/HDX Nigeria schema",
+    "is_real_data": false,
+    "markets": [
+      "Lagos (Mile 12)",
+      "Kano (Dawanau)",
+      "Ibadan (Bodija)",
+      "Abuja (Utako)"
+    ],
+    "commodities": [
+      "Tomatoes",
+      "Onions",
+      "Peppers"
+    ],
+    "training_window": "2018-04-01 to 2023-06-25",
+    "evaluation_window": "2023-07-02 to 2024-12-29"
+  },
+  "validation": "Chronological date-based holdout with structural assertions, plus 5-fold rolling-origin cross-validation",
+  "headline_metrics": {
+    "best_model": "Linear Regression",
+    "mae_ngn": 24.1,
+    "mape_pct": 3.28,
+    "skill_vs_naive_pct": 38.3,
+    "naive_baseline_mae_ngn": 39.06
+  },
+  "known_limitations": [
+    "Dataset is synthetic; accuracy figures describe recovery of a known process, not real-world forecasting performance",
+    "Tree ensembles cannot predict above the maximum price seen in training, which biases them low on a trending series",
+    "No exogenous drivers (fuel price, FX rate, rainfall, conflict) are included",
+    "Prediction intervals capture model variance only and run narrower than nominal"
+  ],
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scikit_learn": "1.8.0"
+  }
+}
