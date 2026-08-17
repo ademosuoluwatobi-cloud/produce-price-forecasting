@@ -1,0 +1,34 @@
+{
+  "model_name": "produce_price_forecaster",
+  "version": "2.0",
+  "author": "Oluwatobi Ademosu \u2014 3MTT Data Science NextGen Cohort",
+  "intended_use": "Short-horizon retail price forecasting for perishable produce across Nigerian market centres, for trader planning and early warning.",
+  "out_of_scope": [
+    "Farm-gate or wholesale pricing",
+    "Commodities outside the training set",
+    "Horizons beyond 12 weeks",
+    "Forecasting through policy or currency shocks"
+  ],
+  "training_window": "2019-01-06 to 2023-06-25",
+  "evaluation_window": "2023-07-02 to 2024-12-29",
+  "validation": "Chronological holdout plus 5-fold rolling-origin cross-validation",
+  "headline_metrics_h1": {
+    "Model": "Ridge Regression",
+    "MAE (NGN)": 23.78,
+    "RMSE (NGN)": 29.73,
+    "MAPE (%)": 3.2,
+    "R2": 0.9349,
+    "Skill vs naive (%)": 37.7
+  },
+  "known_limitations": [
+    "Tree ensembles cannot extrapolate above the training price range on a trending series",
+    "Dataset is simulated; real WFP Nigeria data is monthly and irregularly sampled",
+    "No exogenous drivers (fuel price, FX rate, rainfall, conflict) are included"
+  ],
+  "environment": {
+    "python": "3.11.7",
+    "pandas": "2.1.4",
+    "numpy": "1.26.4",
+    "scikit_learn": "1.2.2"
+  }
+}
