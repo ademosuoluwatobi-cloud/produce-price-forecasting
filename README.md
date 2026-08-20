@@ -7,7 +7,7 @@ validated on a strictly future window.
 **3MTT Data Science NextGen Capstone · Project** · Oluwatobi Ademosu
 
 <!-- TODO before submitting: paste your unlisted YouTube link, and the app URL if you build one -->
-🎥 **[2-minute demo video](PASTE_LINK)**
+🎥 **[2-minute demo video](https://www.youtube.com/watch?v=VmsMSeIYlUI)**
 
 ---
 
